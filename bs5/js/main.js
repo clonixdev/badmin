@@ -232,16 +232,31 @@ function switchVersion(version) {
         // Guardar preferencia
         localStorage.setItem('badmin-version', version);
         
-        // Obtener la página actual
+        // Obtener la ruta actual
         const currentPath = window.location.pathname;
-        const currentFile = currentPath.split('/').pop() || 'index.html';
+        const pathParts = currentPath.split('/').filter(part => part);
         
-        // Redirigir a la versión correspondiente manteniendo la página actual
-        if (version === 'bs4') {
-            window.location.href = '../bs4/' + currentFile;
+        // Obtener el nombre del archivo actual (última parte del path)
+        const currentFile = pathParts[pathParts.length - 1] || 'index.html';
+        
+        // Determinar la ruta relativa correcta
+        // Si estamos en bs5/pages/algo.html, necesitamos ir a ../bs4/pages/algo.html
+        let relativePath = '';
+        if (pathParts.length > 2 && pathParts[1] === 'bs5') {
+            // Estamos dentro de una subcarpeta de bs5
+            const subPath = pathParts.slice(2).join('/');
+            relativePath = '../bs4/' + subPath;
+        } else if (pathParts.length > 2 && pathParts[1] === 'bs4') {
+            // Estamos dentro de una subcarpeta de bs4
+            const subPath = pathParts.slice(2).join('/');
+            relativePath = '../bs5/' + subPath;
         } else {
-            window.location.href = '../bs5/' + currentFile;
+            // Estamos en la raíz de bs4 o bs5
+            relativePath = (version === 'bs4' ? '../bs4/' : '../bs5/') + currentFile;
         }
+        
+        // Redirigir a la versión correspondiente
+        window.location.href = relativePath;
     }
 }
 
