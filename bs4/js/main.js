@@ -226,5 +226,24 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
+// Función para cambiar entre versiones de Bootstrap
+function switchVersion(version) {
+    if (version === 'bs4' || version === 'bs5') {
+        // Guardar preferencia
+        localStorage.setItem('badmin-version', version);
+        
+        // Obtener la página actual
+        const currentPath = window.location.pathname;
+        const currentFile = currentPath.split('/').pop() || 'index.html';
+        
+        // Redirigir a la versión correspondiente manteniendo la página actual
+        if (version === 'bs4') {
+            window.location.href = '../bs4/' + currentFile;
+        } else {
+            window.location.href = '../bs5/' + currentFile;
+        }
+    }
+}
+
 
 

@@ -1,639 +1,270 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard - BAdmin</title>
-    <link rel="stylesheet" href="css/main.css">
+    <title>BAdmin - Selecciona tu versión</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        .logo {
+            margin-bottom: 40px;
+        }
+        
+        .logo-icon {
+            font-size: 64px;
+            color: white;
+            margin-bottom: 16px;
+        }
+        
+        .logo-text {
+            font-size: 48px;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 8px;
+        }
+        
+        .logo-subtitle {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 400;
+        }
+        
+        .version-selector {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 48px;
+        }
+        
+        .version-card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px 32px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            border: 3px solid transparent;
+        }
+        
+        .version-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .version-card.default {
+            border-color: #10b981;
+            background: linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%);
+        }
+        
+        .version-card.default:hover {
+            border-color: #059669;
+        }
+        
+        .version-badge {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .version-card.default .version-badge {
+            background: #10b981;
+            color: white;
+        }
+        
+        .version-card:not(.default) .version-badge {
+            background: #6366f1;
+            color: white;
+        }
+        
+        .version-icon {
+            font-size: 56px;
+            margin-bottom: 20px;
+            display: block;
+        }
+        
+        .version-card.default .version-icon {
+            color: #10b981;
+        }
+        
+        .version-card:not(.default) .version-icon {
+            color: #6366f1;
+        }
+        
+        .version-title {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #1e293b;
+        }
+        
+        .version-description {
+            font-size: 15px;
+            color: #64748b;
+            line-height: 1.6;
+            margin-bottom: 24px;
+        }
+        
+        .version-features {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 24px;
+        }
+        
+        .version-features li {
+            padding: 8px 0;
+            color: #475569;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .version-features li i {
+            margin-right: 10px;
+            font-size: 18px;
+        }
+        
+        .version-card.default .version-features li i {
+            color: #10b981;
+        }
+        
+        .version-card:not(.default) .version-features li i {
+            color: #6366f1;
+        }
+        
+        .version-button {
+            display: inline-block;
+            padding: 12px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 15px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .version-card.default .version-button {
+            background: #10b981;
+            color: white;
+        }
+        
+        .version-card.default .version-button:hover {
+            background: #059669;
+        }
+        
+        .version-card:not(.default) .version-button {
+            background: #6366f1;
+            color: white;
+        }
+        
+        .version-card:not(.default) .version-button:hover {
+            background: #4f46e5;
+        }
+        
+        @media (max-width: 640px) {
+            .version-selector {
+                grid-template-columns: 1fr;
+            }
+            
+            .logo-text {
+                font-size: 36px;
+            }
+            
+            .logo-icon {
+                font-size: 48px;
+            }
+        }
+    </style>
 </head>
-<body class="layout-sidebar">
-    <!-- Page Loader -->
-    <div class="page-loader" id="pageLoader">
-        <div class="loader-content">
-            <div class="loader-spinner"></div>
-            <div class="loader-text">Loading...</div>
+<body>
+    <div class="container">
+        <div class="logo">
+            <i class="bi bi-speedometer2 logo-icon"></i>
+            <h1 class="logo-text">BAdmin</h1>
+            <p class="logo-subtitle">Selecciona la versión de Bootstrap que deseas usar</p>
         </div>
-    </div>
-
-    <aside class="sidebar" id="sidebar">
-    <a href="index.html" class="sidebar-brand">
-        <i class="bi bi-speedometer2 brand-icon"></i>
-        <span class="brand-text">BAdmin</span>
-    </a>
-    <nav class="sidebar-nav">
-        <div class="nav-item">
-            <a href="index.html" class="nav-link" data-page="index">
-                <i class="bi bi-house-door nav-icon"></i>
-                <span class="nav-text">Dashboard</span>
+        
+        <div class="version-selector">
+            <a href="bs5/index.html" class="version-card default" id="bs5-card" onclick="setVersion('bs5')">
+                <span class="version-badge">Recomendado</span>
+                <i class="bi bi-stars version-icon"></i>
+                <h2 class="version-title">Bootstrap 5</h2>
+                <p class="version-description">La versión más reciente y moderna del framework</p>
+                <ul class="version-features">
+                    <li><i class="bi bi-check-circle-fill"></i> Últimas características</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Mejor rendimiento</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Componentes mejorados</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Soporte activo</li>
+                </ul>
+                <span class="version-button">Usar Bootstrap 5</span>
+            </a>
+            
+            <a href="bs4/index.html" class="version-card" id="bs4-card" onclick="setVersion('bs4')">
+                <span class="version-badge">Legacy</span>
+                <i class="bi bi-code-slash version-icon"></i>
+                <h2 class="version-title">Bootstrap 4</h2>
+                <p class="version-description">Versión estable con amplio soporte</p>
+                <ul class="version-features">
+                    <li><i class="bi bi-check-circle-fill"></i> Compatibilidad amplia</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Estable y probado</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Documentación completa</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Compatible con jQuery</li>
+                </ul>
+                <span class="version-button">Usar Bootstrap 4</span>
             </a>
         </div>
-        <div class="nav-item">
-            <a href="tables.html" class="nav-link" data-page="tables">
-                <i class="bi bi-table nav-icon"></i>
-                <span class="nav-text">Tables</span>
-            </a>
-        </div>
-        <div class="nav-item">
-            <a href="forms.html" class="nav-link" data-page="forms">
-                <i class="bi bi-file-text nav-icon"></i>
-                <span class="nav-text">Forms</span>
-            </a>
-        </div>
-        <div class="nav-item">
-            <a href="ui-elements.html" class="nav-link" data-page="ui-elements">
-                <i class="bi bi-palette nav-icon"></i>
-                <span class="nav-text">UI Elements</span>
-            </a>
-        </div>
-        <div class="nav-item">
-            <a href="#" class="nav-link has-submenu" data-submenu="charts-menu" data-page="charts">
-                <i class="bi bi-bar-chart nav-icon"></i>
-                <span class="nav-text">Charts</span>
-                <i class="bi bi-chevron-right nav-arrow"></i>
-            </a>
-            <div class="nav-submenu" id="charts-menu">
-                <div class="nav-submenu-item">
-                    <a href="charts.html" class="nav-submenu-link">
-                        <span>All Charts</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="#" class="nav-submenu-link">
-                        <span>Line Charts</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="#" class="nav-submenu-link">
-                        <span>Bar Charts</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="#" class="nav-submenu-link">
-                        <span>Pie Charts</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-        <div class="nav-item">
-            <a href="chat.html" class="nav-link" data-page="chat">
-                <i class="bi bi-chat-dots nav-icon"></i>
-                <span class="nav-text">Chat</span>
-            </a>
-        </div>
-        <div class="nav-item">
-            <a href="mailbox.html" class="nav-link" data-page="mailbox">
-                <i class="bi bi-envelope nav-icon"></i>
-                <span class="nav-text">Mailbox</span>
-            </a>
-        </div>
-        <div class="nav-item">
-            <a href="calendar.html" class="nav-link" data-page="calendar">
-                <i class="bi bi-calendar nav-icon"></i>
-                <span class="nav-text">Calendar</span>
-            </a>
-        </div>
-        <div class="nav-item">
-            <a href="kanban.html" class="nav-link" data-page="kanban">
-                <i class="bi bi-kanban nav-icon"></i>
-                <span class="nav-text">Kanban</span>
-            </a>
-        </div>
-        <div class="nav-item">
-            <a href="profile.html" class="nav-link" data-page="profile">
-                <i class="bi bi-person nav-icon"></i>
-                <span class="nav-text">Profile</span>
-            </a>
-        </div>
-        <div class="nav-item">
-            <a href="#" class="nav-link has-submenu" data-submenu="pages-menu">
-                <i class="bi bi-file-earmark nav-icon"></i>
-                <span class="nav-text">Pages</span>
-                <i class="bi bi-chevron-right nav-arrow"></i>
-            </a>
-            <div class="nav-submenu" id="pages-menu">
-                <div class="nav-submenu-item">
-                    <a href="starter.html" class="nav-submenu-link">
-                        <span>Starter</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="blank.html" class="nav-submenu-link">
-                        <span>Blank</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="invoice.html" class="nav-submenu-link">
-                        <span>Invoice</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="faq.html" class="nav-submenu-link">
-                        <span>FAQ</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="error-404.html" class="nav-submenu-link">
-                        <span>Error 404</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="error-500.html" class="nav-submenu-link">
-                        <span>Error 500</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-        <div class="nav-item">
-            <a href="#" class="nav-link has-submenu" data-submenu="settings-menu">
-                <i class="bi bi-gear nav-icon"></i>
-                <span class="nav-text">Settings</span>
-                <i class="bi bi-chevron-right nav-arrow"></i>
-            </a>
-            <div class="nav-submenu" id="settings-menu">
-                <div class="nav-submenu-item">
-                    <a href="#" class="nav-submenu-link">
-                        <span>General</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="#" class="nav-submenu-link">
-                        <span>Security</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="#" class="nav-submenu-link">
-                        <span>Notifications</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-        <div class="nav-item">
-            <a href="#" class="nav-link has-submenu" data-submenu="auth-menu">
-                <i class="bi bi-box-arrow-in-right nav-icon"></i>
-                <span class="nav-text">Authentication</span>
-                <i class="bi bi-chevron-right nav-arrow"></i>
-            </a>
-            <div class="nav-submenu" id="auth-menu">
-                <div class="nav-submenu-item">
-                    <a href="login.html" class="nav-submenu-link">
-                        <span>Login (Centered)</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="login-split.html" class="nav-submenu-link">
-                        <span>Login (Split)</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="register.html" class="nav-submenu-link">
-                        <span>Register (Centered)</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="register-split.html" class="nav-submenu-link">
-                        <span>Register (Split)</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="forgot-password.html" class="nav-submenu-link">
-                        <span>Forgot Password (Centered)</span>
-                    </a>
-                </div>
-                <div class="nav-submenu-item">
-                    <a href="forgot-password-split.html" class="nav-submenu-link">
-                        <span>Forgot Password (Split)</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-        <div class="nav-item">
-            <a href="login.html" class="nav-link">
-                <i class="bi bi-box-arrow-right nav-icon"></i>
-                <span class="nav-text">Logout</span>
-            </a>
-        </div>
-    </nav>
-</aside>
-
-
-    <header class="header">
-    <div class="d-flex align-items-center" style="flex: 1;">
-        <button class="btn btn-icon d-md-none me-2" id="sidebarToggle">
-            <i class="bi bi-list"></i>
-        </button>
-        <button class="btn btn-icon d-none d-md-block me-2" id="sidebarCollapse">
-            <i class="bi bi-layout-sidebar"></i>
-        </button>
-        <div class="position-relative header-search">
-            <i class="bi bi-search search-icon"></i>
-            <input type="text" class="form-control" placeholder="Search...">
-        </div>
     </div>
-    <div class="header-actions">
-        <!-- Layout Toggle -->
-        <div class="dropdown">
-            <button class="btn btn-icon" type="button" id="layoutDropdownSidebar" data-bs-toggle="dropdown" title="Change layout">
-                <i class="bi bi-layout-split"></i>
-            </button>
-            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="layoutDropdownSidebar">
-                <li><a class="dropdown-item active" href="index.html" data-layout="sidebar">Sidebar</a></li>
-                <li><a class="dropdown-item" href="index-top-nav.html" data-layout="top-nav">Top Navigation</a></li>
-                <li><a class="dropdown-item" href="index-top-sidebar.html" data-layout="top-sidebar">Top + Sidebar</a></li>
-            </ul>
-        </div>
-        <!-- Fullscreen Toggle -->
-        <button class="btn btn-icon" id="fullscreenToggle" title="Toggle fullscreen">
-            <i class="bi bi-fullscreen"></i>
-        </button>
-        <!-- Toggle de Tema -->
-        <button class="btn btn-icon" id="themeToggle" title="Change theme">
-            <i class="bi bi-moon"></i>
-        </button>
-        <!-- Dropdown Notificaciones -->
-        <div class="dropdown">
-            <button class="btn btn-icon position-relative" type="button" id="notificationsDropdown" data-bs-toggle="dropdown" aria-expanded="false" title="Notifications">
-                <i class="bi bi-bell"></i>
-                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size: 0.65rem; padding: 0.25em 0.5em;">
-                    3
-                </span>
-            </button>
-            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="notificationsDropdown">
-                <li class="dropdown-header">Notifications</li>
-                <li>
-                    <a class="dropdown-item" href="#">
-                        <div class="item-icon bg-primary bg-opacity-10 text-primary">
-                            <i class="bi bi-check-circle"></i>
-                        </div>
-                        <div class="item-content">
-                            <div class="item-title">New order received</div>
-                            <div class="item-text">A new order #1234 has been received</div>
-                            <div class="item-time">5 minutes ago</div>
-                        </div>
-                    </a>
-                </li>
-                <li>
-                    <a class="dropdown-item" href="#">
-                        <div class="item-icon bg-success bg-opacity-10 text-success">
-                            <i class="bi bi-person-plus"></i>
-                        </div>
-                        <div class="item-content">
-                            <div class="item-title">New user registered</div>
-                            <div class="item-text">María Sánchez has registered</div>
-                            <div class="item-time">15 minutes ago</div>
-                        </div>
-                    </a>
-                </li>
-                <li>
-                    <a class="dropdown-item" href="#">
-                        <div class="item-icon bg-warning bg-opacity-10 text-warning">
-                            <i class="bi bi-exclamation-triangle"></i>
-                        </div>
-                        <div class="item-content">
-                            <div class="item-title">System alert</div>
-                            <div class="item-text">Review security configuration</div>
-                            <div class="item-time">1 hour ago</div>
-                        </div>
-                    </a>
-                </li>
-                <li><hr class="dropdown-divider"></li>
-                <li class="dropdown-footer">
-                    <a href="#">View all notifications</a>
-                </li>
-            </ul>
-        </div>
-
-        <!-- Dropdown Mensajes -->
-        <div class="dropdown">
-            <button class="btn btn-icon position-relative" type="button" id="messagesDropdown" data-bs-toggle="dropdown" aria-expanded="false" title="Messages">
-                <i class="bi bi-envelope"></i>
-                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size: 0.65rem; padding: 0.25em 0.5em;">
-                    2
-                </span>
-            </button>
-            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="messagesDropdown">
-                <li class="dropdown-header">Messages</li>
-                <li>
-                    <a class="dropdown-item" href="#">
-                        <div class="item-icon bg-primary bg-opacity-10 text-primary">
-                            <i class="bi bi-person-circle"></i>
-                        </div>
-                        <div class="item-content">
-                            <div class="item-title">Pedro García</div>
-                            <div class="item-text">Could you review the monthly report?</div>
-                            <div class="item-time">10 minutes ago</div>
-                        </div>
-                    </a>
-                </li>
-                <li>
-                    <a class="dropdown-item" href="#">
-                        <div class="item-icon bg-info bg-opacity-10 text-info">
-                            <i class="bi bi-person-circle"></i>
-                        </div>
-                        <div class="item-content">
-                            <div class="item-title">Laura Gómez</div>
-                            <div class="item-text">I need help with the configuration</div>
-                            <div class="item-time">30 minutes ago</div>
-                        </div>
-                    </a>
-                </li>
-                <li><hr class="dropdown-divider"></li>
-                <li class="dropdown-footer">
-                    <a href="#">View all messages</a>
-                </li>
-            </ul>
-        </div>
-
-        <!-- Dropdown Perfil de Usuario -->
-        <div class="dropdown">
-            <div class="user-profile" type="button" id="userProfileDropdown" data-bs-toggle="dropdown" aria-expanded="false">
-                <div class="avatar">JD</div>
-                <div class="d-none d-md-block">
-                    <div style="font-weight: 500; font-size: 0.875rem;">Juan Doe</div>
-                    <div style="font-size: 0.75rem; color: #94a3b8;">Administrator</div>
-                </div>
-                <i class="bi bi-chevron-down ms-2 d-none d-md-block" style="font-size: 0.75rem; color: #94a3b8;"></i>
-            </div>
-            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userProfileDropdown">
-                <li>
-                    <a class="dropdown-item" href="#">
-                        <i class="bi bi-person"></i>
-                        View Profile
-                    </a>
-                </li>
-                <li>
-                    <a class="dropdown-item" href="forms.html">
-                        <i class="bi bi-pencil"></i>
-                        Edit Profile
-                    </a>
-                </li>
-                <li><hr class="dropdown-divider"></li>
-                <li>
-                    <a class="dropdown-item text-danger" href="login.html">
-                        <i class="bi bi-box-arrow-right"></i>
-                        Logout
-                    </a>
-                </li>
-            </ul>
-        </div>
-    </div>
-</header>
-
-
-    <main class="main-content">
-        <div class="d-flex justify-content-between align-items-center mb-4">
-    <div>
-        <h1 class="h3 mb-1">Dashboard</h1>
-        <p class="text-muted mb-0">Welcome to the admin panel</p>
-    </div>
-</div>
-
-<!-- Stats Cards -->
-<div class="row g-4 mb-4">
-    <div class="col-md-6 col-lg-3">
-        <div class="card stats-card">
-            <div class="card-body">
-                <div class="stat-icon bg-primary bg-opacity-10 text-primary">
-                    <i class="bi bi-people"></i>
-                </div>
-                <div class="stat-value">1,234</div>
-                <div class="stat-label">Total Users</div>
-                <div class="mt-2">
-                    <small class="text-success">
-                        <i class="bi bi-arrow-up"></i> 12.5%
-                    </small>
-                    <small class="text-muted ms-2">vs last month</small>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="col-md-6 col-lg-3">
-        <div class="card stats-card">
-            <div class="card-body">
-                <div class="stat-icon bg-success bg-opacity-10 text-success">
-                    <i class="bi bi-cart-check"></i>
-                </div>
-                <div class="stat-value">$45,678</div>
-                <div class="stat-label">Revenue</div>
-                <div class="mt-2">
-                    <small class="text-success">
-                        <i class="bi bi-arrow-up"></i> 8.2%
-                    </small>
-                    <small class="text-muted ms-2">vs last month</small>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="col-md-6 col-lg-3">
-        <div class="card stats-card">
-            <div class="card-body">
-                <div class="stat-icon bg-warning bg-opacity-10 text-warning">
-                    <i class="bi bi-file-earmark-text"></i>
-                </div>
-                <div class="stat-value">567</div>
-                <div class="stat-label">Orders</div>
-                <div class="mt-2">
-                    <small class="text-danger">
-                        <i class="bi bi-arrow-down"></i> 3.1%
-                    </small>
-                    <small class="text-muted ms-2">vs last month</small>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="col-md-6 col-lg-3">
-        <div class="card stats-card">
-            <div class="card-body">
-                <div class="stat-icon bg-info bg-opacity-10 text-info">
-                    <i class="bi bi-graph-up"></i>
-                </div>
-                <div class="stat-value">89.2%</div>
-                <div class="stat-label">Conversion Rate</div>
-                <div class="mt-2">
-                    <small class="text-success">
-                        <i class="bi bi-arrow-up"></i> 2.4%
-                    </small>
-                    <small class="text-muted ms-2">vs last month</small>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- Charts Row -->
-<div class="row g-4 mb-4">
-    <div class="col-lg-8">
-        <div class="card">
-            <div class="card-header">
-                <h5 class="mb-0">Monthly Sales</h5>
-            </div>
-            <div class="card-body">
-                <canvas id="salesChart" height="80"></canvas>
-            </div>
-        </div>
-    </div>
-    <div class="col-lg-4">
-        <div class="card">
-            <div class="card-header">
-                <h5 class="mb-0">Sales Distribution</h5>
-            </div>
-            <div class="card-body">
-                <canvas id="distributionChart" height="80"></canvas>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- Recent Activity -->
-<div class="row g-4">
-    <div class="col-lg-8">
-        <div class="card">
-            <div class="card-header d-flex justify-content-between align-items-center">
-                <h5 class="mb-0">Recent Activity</h5>
-                <a href="#" class="btn btn-sm btn-link">View all</a>
-            </div>
-            <div class="card-body">
-                <div class="table-responsive">
-                    <table class="table table-hover">
-                        <thead>
-                            <tr>
-                                <th>User</th>
-                                <th>Action</th>
-                                <th>Date</th>
-                                <th>Status</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>
-                                    <div class="d-flex align-items-center">
-                                        <div class="avatar me-2" style="width: 32px; height: 32px; font-size: 0.75rem;">JD</div>
-                                        <div>Juan Doe</div>
-                                    </div>
-                                </td>
-                                <td>Created a new order</td>
-                                <td>5 min ago</td>
-                                <td><span class="badge bg-success">Completed</span></td>
-                            </tr>
-                            <tr>
-                                <td>
-                                    <div class="d-flex align-items-center">
-                                        <div class="avatar me-2" style="width: 32px; height: 32px; font-size: 0.75rem; background: linear-gradient(135deg, #10b981, #06b6d4);">MS</div>
-                                        <div>María Sánchez</div>
-                                    </div>
-                                </td>
-                                <td>Updated a product</td>
-                                <td>15 min ago</td>
-                                <td><span class="badge bg-info">In Progress</span></td>
-                            </tr>
-                            <tr>
-                                <td>
-                                    <div class="d-flex align-items-center">
-                                        <div class="avatar me-2" style="width: 32px; height: 32px; font-size: 0.75rem; background: linear-gradient(135deg, #f59e0b, #ef4444);">PG</div>
-                                        <div>Pedro García</div>
-                                    </div>
-                                </td>
-                                <td>Deleted a user</td>
-                                <td>1 hour ago</td>
-                                <td><span class="badge bg-danger">Deleted</span></td>
-                            </tr>
-                            <tr>
-                                <td>
-                                    <div class="d-flex align-items-center">
-                                        <div class="avatar me-2" style="width: 32px; height: 32px; font-size: 0.75rem; background: linear-gradient(135deg, #8b5cf6, #6366f1);">LG</div>
-                                        <div>Laura Gómez</div>
-                                    </div>
-                                </td>
-                                <td>Uploaded a file</td>
-                                <td>2 hours ago</td>
-                                <td><span class="badge bg-success">Completed</span></td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="col-lg-4">
-        <div class="card">
-            <div class="card-header">
-                <h5 class="mb-0">Pending Tasks</h5>
-            </div>
-            <div class="card-body">
-                <div class="list-group list-group-flush">
-                    <div class="list-group-item border-0 px-0">
-                        <div class="d-flex align-items-center">
-                            <input type="checkbox" class="form-check-input me-3" id="task1">
-                            <label for="task1" class="mb-0 flex-grow-1">
-                                Review monthly reports
-                            </label>
-                        </div>
-                    </div>
-                    <div class="list-group-item border-0 px-0">
-                        <div class="d-flex align-items-center">
-                            <input type="checkbox" class="form-check-input me-3" id="task2" checked>
-                            <label for="task2" class="mb-0 flex-grow-1 text-decoration-line-through text-muted">
-                                Update documentation
-                            </label>
-                        </div>
-                    </div>
-                    <div class="list-group-item border-0 px-0">
-                        <div class="d-flex align-items-center">
-                            <input type="checkbox" class="form-check-input me-3" id="task3">
-                            <label for="task3" class="mb-0 flex-grow-1">
-                                Team meeting
-                            </label>
-                        </div>
-                    </div>
-                    <div class="list-group-item border-0 px-0">
-                        <div class="d-flex align-items-center">
-                            <input type="checkbox" class="form-check-input me-3" id="task4">
-                            <label for="task4" class="mb-0 flex-grow-1">
-                                Optimize database
-                            </label>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
-<script src="js/charts.js"></script>
-
-
-    </main>
-    <footer class="footer">
-    <div class="footer-left">
-        <span>&copy; 2024 <strong>BAdmin</strong>. All rights reserved.</span>
-    </div>
-    <div class="footer-right">
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms of Service</a>
-        <a href="#">Support</a>
-    </div>
-</footer>
-
-
-
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
-    <script src="js/charts.js"></script>
-    <script src="js/main.js"></script>
+    
     <script>
-        // Ocultar loader cuando la página esté completamente cargada
-        window.addEventListener('load', function() {
-            const loader = document.getElementById('pageLoader');
-            if (loader) {
-                loader.classList.add('fade-out');
+        // Guardar preferencia en localStorage
+        function setVersion(version) {
+            localStorage.setItem('badmin-version', version);
+        }
+        
+        // Verificar si hay una preferencia guardada y redirigir automáticamente
+        window.addEventListener('DOMContentLoaded', function() {
+            const savedVersion = localStorage.getItem('badmin-version');
+            if (savedVersion && savedVersion !== 'none') {
+                // Pequeño delay para mostrar la página brevemente
                 setTimeout(function() {
-                    loader.style.display = 'none';
-                }, 300);
+                    if (savedVersion === 'bs5') {
+                        window.location.href = 'bs5/index.html';
+                    } else if (savedVersion === 'bs4') {
+                        window.location.href = 'bs4/index.html';
+                    }
+                }, 500);
             }
         });
     </script>

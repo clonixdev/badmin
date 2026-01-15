@@ -12,6 +12,27 @@
         </div>
     </div>
     <div class="header-actions">
+        <!-- Bootstrap Version Selector -->
+        <div class="dropdown">
+            <button class="btn btn-icon" type="button" id="versionDropdown" data-bs-toggle="dropdown" title="Cambiar versión de Bootstrap">
+                <i class="bi bi-code-square"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="versionDropdown">
+                <li class="dropdown-header">Versión de Bootstrap</li>
+                <li>
+                    <a class="dropdown-item active" href="#" onclick="switchVersion('bs5'); return false;">
+                        <i class="bi bi-stars me-2"></i>
+                        Bootstrap 5 <span class="badge bg-success ms-2">Actual</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="dropdown-item" href="#" onclick="switchVersion('bs4'); return false;">
+                        <i class="bi bi-code-slash me-2"></i>
+                        Bootstrap 4
+                    </a>
+                </li>
+            </ul>
+        </div>
         <!-- Layout Toggle -->
         <div class="dropdown">
             <button class="btn btn-icon" type="button" id="layoutDropdownSidebar" data-bs-toggle="dropdown" title="Change layout">
