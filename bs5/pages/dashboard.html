@@ -1,0 +1,221 @@
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h1 class="h3 mb-1">Dashboard</h1>
+        <p class="text-muted mb-0">Welcome to the admin panel</p>
+    </div>
+</div>
+
+<!-- Stats Cards -->
+<div class="row g-4 mb-4">
+    <div class="col-md-6 col-lg-3">
+        <div class="card stats-card">
+            <div class="card-body">
+                <div class="stat-icon bg-primary bg-opacity-10 text-primary">
+                    <i class="bi bi-people"></i>
+                </div>
+                <div class="stat-value">1,234</div>
+                <div class="stat-label">Total Users</div>
+                <div class="mt-2">
+                    <small class="text-success">
+                        <i class="bi bi-arrow-up"></i> 12.5%
+                    </small>
+                    <small class="text-muted ms-2">vs last month</small>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+        <div class="card stats-card">
+            <div class="card-body">
+                <div class="stat-icon bg-success bg-opacity-10 text-success">
+                    <i class="bi bi-cart-check"></i>
+                </div>
+                <div class="stat-value">$45,678</div>
+                <div class="stat-label">Revenue</div>
+                <div class="mt-2">
+                    <small class="text-success">
+                        <i class="bi bi-arrow-up"></i> 8.2%
+                    </small>
+                    <small class="text-muted ms-2">vs last month</small>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+        <div class="card stats-card">
+            <div class="card-body">
+                <div class="stat-icon bg-warning bg-opacity-10 text-warning">
+                    <i class="bi bi-file-earmark-text"></i>
+                </div>
+                <div class="stat-value">567</div>
+                <div class="stat-label">Orders</div>
+                <div class="mt-2">
+                    <small class="text-danger">
+                        <i class="bi bi-arrow-down"></i> 3.1%
+                    </small>
+                    <small class="text-muted ms-2">vs last month</small>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+        <div class="card stats-card">
+            <div class="card-body">
+                <div class="stat-icon bg-info bg-opacity-10 text-info">
+                    <i class="bi bi-graph-up"></i>
+                </div>
+                <div class="stat-value">89.2%</div>
+                <div class="stat-label">Conversion Rate</div>
+                <div class="mt-2">
+                    <small class="text-success">
+                        <i class="bi bi-arrow-up"></i> 2.4%
+                    </small>
+                    <small class="text-muted ms-2">vs last month</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Charts Row -->
+<div class="row g-4 mb-4">
+    <div class="col-lg-8">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Monthly Sales</h5>
+            </div>
+            <div class="card-body">
+                <canvas id="salesChart" height="80"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-4">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Sales Distribution</h5>
+            </div>
+            <div class="card-body">
+                <canvas id="distributionChart" height="80"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Recent Activity -->
+<div class="row g-4">
+    <div class="col-lg-8">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Recent Activity</h5>
+                <a href="#" class="btn btn-sm btn-link">View all</a>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th>User</th>
+                                <th>Action</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <div class="avatar me-2" style="width: 32px; height: 32px; font-size: 0.75rem;">JD</div>
+                                        <div>Juan Doe</div>
+                                    </div>
+                                </td>
+                                <td>Created a new order</td>
+                                <td>5 min ago</td>
+                                <td><span class="badge bg-success">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <div class="avatar me-2" style="width: 32px; height: 32px; font-size: 0.75rem; background: linear-gradient(135deg, #10b981, #06b6d4);">MS</div>
+                                        <div>María Sánchez</div>
+                                    </div>
+                                </td>
+                                <td>Updated a product</td>
+                                <td>15 min ago</td>
+                                <td><span class="badge bg-info">In Progress</span></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <div class="avatar me-2" style="width: 32px; height: 32px; font-size: 0.75rem; background: linear-gradient(135deg, #f59e0b, #ef4444);">PG</div>
+                                        <div>Pedro García</div>
+                                    </div>
+                                </td>
+                                <td>Deleted a user</td>
+                                <td>1 hour ago</td>
+                                <td><span class="badge bg-danger">Deleted</span></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <div class="avatar me-2" style="width: 32px; height: 32px; font-size: 0.75rem; background: linear-gradient(135deg, #8b5cf6, #6366f1);">LG</div>
+                                        <div>Laura Gómez</div>
+                                    </div>
+                                </td>
+                                <td>Uploaded a file</td>
+                                <td>2 hours ago</td>
+                                <td><span class="badge bg-success">Completed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-4">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Pending Tasks</h5>
+            </div>
+            <div class="card-body">
+                <div class="list-group list-group-flush">
+                    <div class="list-group-item border-0 px-0">
+                        <div class="d-flex align-items-center">
+                            <input type="checkbox" class="form-check-input me-3" id="task1">
+                            <label for="task1" class="mb-0 flex-grow-1">
+                                Review monthly reports
+                            </label>
+                        </div>
+                    </div>
+                    <div class="list-group-item border-0 px-0">
+                        <div class="d-flex align-items-center">
+                            <input type="checkbox" class="form-check-input me-3" id="task2" checked>
+                            <label for="task2" class="mb-0 flex-grow-1 text-decoration-line-through text-muted">
+                                Update documentation
+                            </label>
+                        </div>
+                    </div>
+                    <div class="list-group-item border-0 px-0">
+                        <div class="d-flex align-items-center">
+                            <input type="checkbox" class="form-check-input me-3" id="task3">
+                            <label for="task3" class="mb-0 flex-grow-1">
+                                Team meeting
+                            </label>
+                        </div>
+                    </div>
+                    <div class="list-group-item border-0 px-0">
+                        <div class="d-flex align-items-center">
+                            <input type="checkbox" class="form-check-input me-3" id="task4">
+                            <label for="task4" class="mb-0 flex-grow-1">
+                                Optimize database
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script src="js/charts.js"></script>
+

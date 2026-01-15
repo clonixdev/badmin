@@ -1,0 +1,8 @@
+// Importar variables personalizadas primero
+@import 'variables';
+
+// Importar Bootstrap completo desde node_modules
+@import '../node_modules/bootstrap/scss/bootstrap';
+
+// Importar estilos personalizados
+@import 'custom';

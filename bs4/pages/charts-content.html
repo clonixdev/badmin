@@ -1,0 +1,88 @@
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h1 class="h3 mb-1">Charts and Statistics</h1>
+        <p class="text-muted mb-0">Visualize your data interactively</p>
+    </div>
+    <div class="btn-group">
+        <button class="btn btn-outline-primary btn-sm active" data-period="week">Week</button>
+        <button class="btn btn-outline-primary btn-sm" data-period="month">Month</button>
+        <button class="btn btn-outline-primary btn-sm" data-period="year">Year</button>
+    </div>
+</div>
+
+<!-- Gráfico de Línea -->
+<div class="row g-4 mb-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Monthly Sales</h5>
+            </div>
+            <div class="card-body">
+                <canvas id="lineChart" height="60"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Gráficos de Barra y Dona -->
+<div class="row g-4 mb-4">
+    <div class="col-lg-8">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Sales Comparison</h5>
+            </div>
+            <div class="card-body">
+                <canvas id="barChart" height="60"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-4">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Distribution by Category</h5>
+            </div>
+            <div class="card-body">
+                <canvas id="doughnutChart" height="60"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Gráfico de Área y Polar -->
+<div class="row g-4">
+    <div class="col-lg-6">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">User Growth</h5>
+            </div>
+            <div class="card-body">
+                <canvas id="areaChart" height="60"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Traffic Distribution</h5>
+            </div>
+            <div class="card-body">
+                <canvas id="polarChart" height="60"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script src="js/charts.js"></script>
+<script>
+    // Cambiar período de gráficos
+    document.querySelectorAll('[data-period]').forEach(btn => {
+        btn.addEventListener('click', function() {
+            document.querySelectorAll('[data-period]').forEach(b => b.classList.remove('active'));
+            this.classList.add('active');
+            // Aquí se actualizarían los gráficos con nuevos datos
+            console.log('Period selected:', this.dataset.period);
+        });
+    });
+</script>
+

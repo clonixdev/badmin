@@ -1,0 +1,202 @@
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h1 class="h3 mb-1">Data Tables</h1>
+        <p class="text-muted mb-0">Manage and view your data</p>
+    </div>
+    <button class="btn btn-primary">
+        <i class="bi bi-plus-circle me-2"></i>New Record
+    </button>
+</div>
+
+<div class="card">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <h5 class="mb-0">Users List</h5>
+        <div class="d-flex gap-2">
+            <select class="form-select form-select-sm" style="width: auto;" id="pageSize">
+                <option value="10">10 per page</option>
+                <option value="25" selected>25 per page</option>
+                <option value="50">50 per page</option>
+                <option value="100">100 per page</option>
+            </select>
+        </div>
+    </div>
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-hover" id="dataTable">
+                <thead>
+                    <tr>
+                        <th>
+                            <input type="checkbox" class="form-check-input" id="selectAll">
+                        </th>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Status</th>
+                        <th>Registration Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    <tr>
+                        <td><input type="checkbox" class="form-check-input"></td>
+                        <td>1</td>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <div class="avatar me-2" style="width: 32px; height: 32px; font-size: 0.75rem;">JD</div>
+                                <div>Juan Doe</div>
+                            </div>
+                        </td>
+                        <td>juan.doe@example.com</td>
+                        <td><span class="badge bg-primary">Administrator</span></td>
+                        <td><span class="badge bg-success">Active</span></td>
+                        <td>2024-01-15</td>
+                        <td>
+                            <div class="btn-group btn-group-sm">
+                                <button class="btn btn-outline-primary" title="Edit">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                                <button class="btn btn-outline-danger" title="Delete">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" class="form-check-input"></td>
+                        <td>2</td>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <div class="avatar me-2" style="width: 32px; height: 32px; font-size: 0.75rem; background: linear-gradient(135deg, #10b981, #06b6d4);">MS</div>
+                                <div>María Sánchez</div>
+                            </div>
+                        </td>
+                        <td>maria.sanchez@example.com</td>
+                        <td><span class="badge bg-info">Editor</span></td>
+                        <td><span class="badge bg-success">Active</span></td>
+                        <td>2024-01-20</td>
+                        <td>
+                            <div class="btn-group btn-group-sm">
+                                <button class="btn btn-outline-primary" title="Edit">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                                <button class="btn btn-outline-danger" title="Delete">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" class="form-check-input"></td>
+                        <td>3</td>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <div class="avatar me-2" style="width: 32px; height: 32px; font-size: 0.75rem; background: linear-gradient(135deg, #f59e0b, #ef4444);">PG</div>
+                                <div>Pedro García</div>
+                            </div>
+                        </td>
+                        <td>pedro.garcia@example.com</td>
+                        <td><span class="badge bg-secondary">User</span></td>
+                        <td><span class="badge bg-warning">Pending</span></td>
+                        <td>2024-02-01</td>
+                        <td>
+                            <div class="btn-group btn-group-sm">
+                                <button class="btn btn-outline-primary" title="Edit">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                                <button class="btn btn-outline-danger" title="Delete">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" class="form-check-input"></td>
+                        <td>4</td>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <div class="avatar me-2" style="width: 32px; height: 32px; font-size: 0.75rem; background: linear-gradient(135deg, #8b5cf6, #6366f1);">LG</div>
+                                <div>Laura Gómez</div>
+                            </div>
+                        </td>
+                        <td>laura.gomez@example.com</td>
+                        <td><span class="badge bg-info">Editor</span></td>
+                        <td><span class="badge bg-success">Active</span></td>
+                        <td>2024-02-05</td>
+                        <td>
+                            <div class="btn-group btn-group-sm">
+                                <button class="btn btn-outline-primary" title="Edit">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                                <button class="btn btn-outline-danger" title="Delete">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" class="form-check-input"></td>
+                        <td>5</td>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <div class="avatar me-2" style="width: 32px; height: 32px; font-size: 0.75rem; background: linear-gradient(135deg, #06b6d4, #6366f1);">CR</div>
+                                <div>Carlos Rodríguez</div>
+                            </div>
+                        </td>
+                        <td>carlos.rodriguez@example.com</td>
+                        <td><span class="badge bg-secondary">User</span></td>
+                        <td><span class="badge bg-danger">Inactive</span></td>
+                        <td>2024-02-10</td>
+                        <td>
+                            <div class="btn-group btn-group-sm">
+                                <button class="btn btn-outline-primary" title="Edit">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                                <button class="btn btn-outline-danger" title="Delete">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <nav aria-label="Pagination">
+            <ul class="pagination justify-content-center mb-0">
+                <li class="page-item disabled">
+                    <a class="page-link" href="#" tabindex="-1">Previous</a>
+                </li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item">
+                    <a class="page-link" href="#">Next</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</div>
+
+<script>
+    // Búsqueda en tabla
+    document.getElementById('searchInput')?.addEventListener('input', function(e) {
+        const searchTerm = e.target.value.toLowerCase();
+        const rows = document.querySelectorAll('#tableBody tr');
+        
+        rows.forEach(row => {
+            const text = row.textContent.toLowerCase();
+            row.style.display = text.includes(searchTerm) ? '' : 'none';
+        });
+    });
+
+    // Select all checkbox
+    document.getElementById('selectAll')?.addEventListener('change', function(e) {
+        const checkboxes = document.querySelectorAll('#tableBody input[type="checkbox"]');
+        checkboxes.forEach(checkbox => {
+            checkbox.checked = e.target.checked;
+        });
+    });
+</script>
+
+
+

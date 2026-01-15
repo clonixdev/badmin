@@ -1,0 +1,110 @@
+<div class="login-split-container">
+    <div class="login-split-left">
+        <div class="login-split-content">
+            <i class="bi bi-shield-lock login-split-icon"></i>
+            <h1>Welcome to BAdmin</h1>
+            <p>Manage your business efficiently with our powerful and intuitive admin panel. Get started today!</p>
+        </div>
+    </div>
+    <div class="login-split-right">
+        <div class="login-split-card">
+            <div class="login-header">
+                <div class="login-icon">
+                    <i class="bi bi-shield-lock"></i>
+                </div>
+                <h1>Welcome Back</h1>
+                <p>Sign in to continue</p>
+            </div>
+            <form id="loginFormSplit">
+                <div class="mb-3">
+                    <label for="emailSplit" class="form-label">Email Address</label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-light border-end-0">
+                            <i class="bi bi-envelope"></i>
+                        </span>
+                        <input type="email" class="form-control border-start-0" id="emailSplit" placeholder="your@email.com" required>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="passwordSplit" class="form-label">Password</label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-light border-end-0">
+                            <i class="bi bi-lock"></i>
+                        </span>
+                        <input type="password" class="form-control border-start-0" id="passwordSplit" placeholder="••••••••" required>
+                        <button type="button" class="btn btn-link text-muted border-start-0 border-0" id="togglePasswordSplit" style="z-index: 10; cursor: pointer; position: relative;">
+                            <i class="bi bi-eye"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input" id="rememberSplit">
+                        <label class="form-check-label" for="rememberSplit">
+                            Remember me
+                        </label>
+                    </div>
+                    <a href="forgot-password-split.html" class="text-decoration-none">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary w-100 mb-3">
+                    Log In
+                </button>
+                <div class="text-center">
+                    <p class="text-muted mb-0">
+                        Don't have an account? 
+                        <a href="register-split.html" class="text-decoration-none">Sign up here</a>
+                    </p>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Toggle password visibility - ejecutar inmediatamente
+    (function() {
+        function initPasswordToggle() {
+            const togglePasswordSplit = document.getElementById('togglePasswordSplit');
+            if (togglePasswordSplit) {
+                togglePasswordSplit.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    const passwordInput = document.getElementById('passwordSplit');
+                    const icon = this.querySelector('i');
+                    
+                    if (passwordInput && icon) {
+                        if (passwordInput.type === 'password') {
+                            passwordInput.type = 'text';
+                            icon.classList.remove('bi-eye');
+                            icon.classList.add('bi-eye-slash');
+                        } else {
+                            passwordInput.type = 'password';
+                            icon.classList.remove('bi-eye-slash');
+                            icon.classList.add('bi-eye');
+                        }
+                    }
+                });
+            }
+        }
+
+        // Intentar inicializar inmediatamente
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initPasswordToggle);
+        } else {
+            initPasswordToggle();
+        }
+
+        // Form submission for split login
+        document.addEventListener('DOMContentLoaded', function() {
+            const loginFormSplit = document.getElementById('loginFormSplit');
+            if (loginFormSplit) {
+                loginFormSplit.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    // Authentication logic would go here
+                    window.location.href = 'index.html';
+                });
+            }
+        });
+    })();
+</script>
+

@@ -1,0 +1,35 @@
+{
+  "name": "admin-panel-bootstrap",
+  "version": "1.0.0",
+  "description": "Admin panel elegante con Bootstrap y SASS",
+  "main": "index.html",
+  "scripts": {
+    "sass:bs4": "sass bs4/scss/main.scss bs4/css/main.css",
+    "sass:bs5": "sass bs5/scss/main.scss bs5/css/main.css",
+    "sass:bs4:watch": "sass --watch bs4/scss/main.scss:bs4/css/main.css",
+    "sass:bs5:watch": "sass --watch bs5/scss/main.scss:bs5/css/main.css",
+    "build:bs4": "node bs4/build.js",
+    "build:bs5": "node bs5/build.js",
+    "build:all": "npm run sass:bs4 && npm run sass:bs5 && npm run build:bs4 && npm run build:bs5",
+    "start": "echo 'Abre index.html en tu navegador o usa un servidor local'"
+  },
+  "keywords": [
+    "admin",
+    "panel",
+    "bootstrap",
+    "sass"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bootstrap": "^5.3.0",
+    "chart.js": "^4.4.0"
+  },
+  "devDependencies": {
+    "sass": "^1.69.0"
+  }
+}
+
+
+
+

@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice - BAdmin</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body class="layout-sidebar">
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <div class="loader-text">Loading...</div>
+        </div>
+    </div>
+
+    <aside class="sidebar" id="sidebar">
+    <a href="index.html" class="sidebar-brand">
+        <i class="bi bi-speedometer2 brand-icon"></i>
+        <span class="brand-text">BAdmin</span>
+    </a>
+    <nav class="sidebar-nav">
+        <div class="nav-item">
+            <a href="index.html" class="nav-link" data-page="index">
+                <i class="bi bi-house-door nav-icon"></i>
+                <span class="nav-text">Dashboard</span>
+            </a>
+        </div>
+        <div class="nav-item">
+            <a href="tables.html" class="nav-link" data-page="tables">
+                <i class="bi bi-table nav-icon"></i>
+                <span class="nav-text">Tables</span>
+            </a>
+        </div>
+        <div class="nav-item">
+            <a href="forms.html" class="nav-link" data-page="forms">
+                <i class="bi bi-file-text nav-icon"></i>
+                <span class="nav-text">Forms</span>
+            </a>
+        </div>
+        <div class="nav-item">
+            <a href="ui-elements.html" class="nav-link" data-page="ui-elements">
+                <i class="bi bi-palette nav-icon"></i>
+                <span class="nav-text">UI Elements</span>
+            </a>
+        </div>
+        <div class="nav-item">
+            <a href="#" class="nav-link has-submenu" data-submenu="charts-menu" data-page="charts">
+                <i class="bi bi-bar-chart nav-icon"></i>
+                <span class="nav-text">Charts</span>
+                <i class="bi bi-chevron-right nav-arrow"></i>
+            </a>
+            <div class="nav-submenu" id="charts-menu">
+                <div class="nav-submenu-item">
+                    <a href="charts.html" class="nav-submenu-link">
+                        <span>All Charts</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="#" class="nav-submenu-link">
+                        <span>Line Charts</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="#" class="nav-submenu-link">
+                        <span>Bar Charts</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="#" class="nav-submenu-link">
+                        <span>Pie Charts</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="nav-item">
+            <a href="chat.html" class="nav-link" data-page="chat">
+                <i class="bi bi-chat-dots nav-icon"></i>
+                <span class="nav-text">Chat</span>
+            </a>
+        </div>
+        <div class="nav-item">
+            <a href="mailbox.html" class="nav-link" data-page="mailbox">
+                <i class="bi bi-envelope nav-icon"></i>
+                <span class="nav-text">Mailbox</span>
+            </a>
+        </div>
+        <div class="nav-item">
+            <a href="calendar.html" class="nav-link" data-page="calendar">
+                <i class="bi bi-calendar nav-icon"></i>
+                <span class="nav-text">Calendar</span>
+            </a>
+        </div>
+        <div class="nav-item">
+            <a href="kanban.html" class="nav-link" data-page="kanban">
+                <i class="bi bi-kanban nav-icon"></i>
+                <span class="nav-text">Kanban</span>
+            </a>
+        </div>
+        <div class="nav-item">
+            <a href="profile.html" class="nav-link" data-page="profile">
+                <i class="bi bi-person nav-icon"></i>
+                <span class="nav-text">Profile</span>
+            </a>
+        </div>
+        <div class="nav-item">
+            <a href="#" class="nav-link has-submenu" data-submenu="pages-menu">
+                <i class="bi bi-file-earmark nav-icon"></i>
+                <span class="nav-text">Pages</span>
+                <i class="bi bi-chevron-right nav-arrow"></i>
+            </a>
+            <div class="nav-submenu" id="pages-menu">
+                <div class="nav-submenu-item">
+                    <a href="starter.html" class="nav-submenu-link">
+                        <span>Starter</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="blank.html" class="nav-submenu-link">
+                        <span>Blank</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="invoice.html" class="nav-submenu-link">
+                        <span>Invoice</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="faq.html" class="nav-submenu-link">
+                        <span>FAQ</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="error-404.html" class="nav-submenu-link">
+                        <span>Error 404</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="error-500.html" class="nav-submenu-link">
+                        <span>Error 500</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="nav-item">
+            <a href="#" class="nav-link has-submenu" data-submenu="settings-menu">
+                <i class="bi bi-gear nav-icon"></i>
+                <span class="nav-text">Settings</span>
+                <i class="bi bi-chevron-right nav-arrow"></i>
+            </a>
+            <div class="nav-submenu" id="settings-menu">
+                <div class="nav-submenu-item">
+                    <a href="#" class="nav-submenu-link">
+                        <span>General</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="#" class="nav-submenu-link">
+                        <span>Security</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="#" class="nav-submenu-link">
+                        <span>Notifications</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="nav-item">
+            <a href="#" class="nav-link has-submenu" data-submenu="auth-menu">
+                <i class="bi bi-box-arrow-in-right nav-icon"></i>
+                <span class="nav-text">Authentication</span>
+                <i class="bi bi-chevron-right nav-arrow"></i>
+            </a>
+            <div class="nav-submenu" id="auth-menu">
+                <div class="nav-submenu-item">
+                    <a href="login.html" class="nav-submenu-link">
+                        <span>Login (Centered)</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="login-split.html" class="nav-submenu-link">
+                        <span>Login (Split)</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="register.html" class="nav-submenu-link">
+                        <span>Register (Centered)</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="register-split.html" class="nav-submenu-link">
+                        <span>Register (Split)</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="forgot-password.html" class="nav-submenu-link">
+                        <span>Forgot Password (Centered)</span>
+                    </a>
+                </div>
+                <div class="nav-submenu-item">
+                    <a href="forgot-password-split.html" class="nav-submenu-link">
+                        <span>Forgot Password (Split)</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="nav-item">
+            <a href="login.html" class="nav-link">
+                <i class="bi bi-box-arrow-right nav-icon"></i>
+                <span class="nav-text">Logout</span>
+            </a>
+        </div>
+    </nav>
+</aside>
+
+
+    <header class="header">
+    <div class="d-flex align-items-center" style="flex: 1;">
+        <button class="btn btn-icon d-md-none mr-2" id="sidebarToggle">
+            <i class="bi bi-list"></i>
+        </button>
+        <button class="btn btn-icon d-none d-md-block mr-2" id="sidebarCollapse">
+            <i class="bi bi-layout-sidebar"></i>
+        </button>
+        <div class="position-relative header-search">
+            <i class="bi bi-search search-icon"></i>
+            <input type="text" class="form-control" placeholder="Search...">
+        </div>
+    </div>
+    <div class="header-actions">
+        <!-- Layout Toggle -->
+        <div class="dropdown">
+            <button class="btn btn-icon" type="button" id="layoutDropdownSidebar" data-toggle="dropdown" title="Change layout">
+                <i class="bi bi-layout-split"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-right" aria-labelledby="layoutDropdownSidebar">
+                <li><a class="dropdown-item active" href="index.html" data-layout="sidebar">Sidebar</a></li>
+                <li><a class="dropdown-item" href="index-top-nav.html" data-layout="top-nav">Top Navigation</a></li>
+                <li><a class="dropdown-item" href="index-top-sidebar.html" data-layout="top-sidebar">Top + Sidebar</a></li>
+            </ul>
+        </div>
+        <!-- Fullscreen Toggle -->
+        <button class="btn btn-icon" id="fullscreenToggle" title="Toggle fullscreen">
+            <i class="bi bi-fullscreen"></i>
+        </button>
+        <!-- Toggle de Tema -->
+        <button class="btn btn-icon" id="themeToggle" title="Change theme">
+            <i class="bi bi-moon"></i>
+        </button>
+        <!-- Dropdown Notificaciones -->
+        <div class="dropdown">
+            <button class="btn btn-icon position-relative" type="button" id="notificationsDropdown" data-toggle="dropdown" aria-expanded="false" title="Notifications">
+                <i class="bi bi-bell"></i>
+                <span class="position-absolute top-0 right-0 badge badge-pill badge-danger" style="font-size: 0.65rem; padding: 0.25em 0.5em; transform: translate(25%, -25%);">
+                    3
+                </span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-right" aria-labelledby="notificationsDropdown">
+                <li class="dropdown-header">Notifications</li>
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <div class="item-icon" style="background-color: rgba(99, 102, 241, 0.1); color: #6366f1;">
+                            <i class="bi bi-check-circle"></i>
+                        </div>
+                        <div class="item-content">
+                            <div class="item-title">New order received</div>
+                            <div class="item-text">A new order #1234 has been received</div>
+                            <div class="item-time">5 minutes ago</div>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <div class="item-icon" style="background-color: rgba(16, 185, 129, 0.1); color: #10b981;">
+                            <i class="bi bi-person-plus"></i>
+                        </div>
+                        <div class="item-content">
+                            <div class="item-title">New user registered</div>
+                            <div class="item-text">María Sánchez has registered</div>
+                            <div class="item-time">15 minutes ago</div>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <div class="item-icon" style="background-color: rgba(245, 158, 11, 0.1); color: #f59e0b;">
+                            <i class="bi bi-exclamation-triangle"></i>
+                        </div>
+                        <div class="item-content">
+                            <div class="item-title">System alert</div>
+                            <div class="item-text">Review security configuration</div>
+                            <div class="item-time">1 hour ago</div>
+                        </div>
+                    </a>
+                </li>
+                <li><hr class="dropdown-divider"></li>
+                <li class="dropdown-footer">
+                    <a href="#">View all notifications</a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Dropdown Mensajes -->
+        <div class="dropdown">
+            <button class="btn btn-icon position-relative" type="button" id="messagesDropdown" data-toggle="dropdown" aria-expanded="false" title="Messages">
+                <i class="bi bi-envelope"></i>
+                <span class="position-absolute top-0 right-0 badge badge-pill badge-danger" style="font-size: 0.65rem; padding: 0.25em 0.5em; transform: translate(25%, -25%);">
+                    2
+                </span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-right" aria-labelledby="messagesDropdown">
+                <li class="dropdown-header">Messages</li>
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <div class="item-icon" style="background-color: rgba(99, 102, 241, 0.1); color: #6366f1;">
+                            <i class="bi bi-person-circle"></i>
+                        </div>
+                        <div class="item-content">
+                            <div class="item-title">Pedro García</div>
+                            <div class="item-text">Could you review the monthly report?</div>
+                            <div class="item-time">10 minutes ago</div>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <div class="item-icon" style="background-color: rgba(6, 182, 212, 0.1); color: #06b6d4;">
+                            <i class="bi bi-person-circle"></i>
+                        </div>
+                        <div class="item-content">
+                            <div class="item-title">Laura Gómez</div>
+                            <div class="item-text">I need help with the configuration</div>
+                            <div class="item-time">30 minutes ago</div>
+                        </div>
+                    </a>
+                </li>
+                <li><hr class="dropdown-divider"></li>
+                <li class="dropdown-footer">
+                    <a href="#">View all messages</a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Dropdown Perfil de Usuario -->
+        <div class="dropdown">
+            <div class="user-profile" type="button" id="userProfileDropdown" data-toggle="dropdown" aria-expanded="false">
+                <div class="avatar">JD</div>
+                <div class="d-none d-md-block">
+                    <div style="font-weight: 500; font-size: 0.875rem;">Juan Doe</div>
+                    <div style="font-size: 0.75rem; color: #94a3b8;">Administrator</div>
+                </div>
+                <i class="bi bi-chevron-down ml-2 d-none d-md-block" style="font-size: 0.75rem; color: #94a3b8;"></i>
+            </div>
+            <ul class="dropdown-menu dropdown-menu-right" aria-labelledby="userProfileDropdown">
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <i class="bi bi-person"></i>
+                        View Profile
+                    </a>
+                </li>
+                <li>
+                    <a class="dropdown-item" href="forms.html">
+                        <i class="bi bi-pencil"></i>
+                        Edit Profile
+                    </a>
+                </li>
+                <li><hr class="dropdown-divider"></li>
+                <li>
+                    <a class="dropdown-item text-danger" href="login.html">
+                        <i class="bi bi-box-arrow-right"></i>
+                        Logout
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+
+    <main class="main-content">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h1 class="h3 mb-1">Invoice</h1>
+        <p class="text-muted mb-0">Invoice #INV-2024-001</p>
+    </div>
+    <div class="d-flex gap-2">
+        <button class="btn btn-outline-primary">
+            <i class="bi bi-download me-2"></i>Download PDF
+        </button>
+        <button class="btn btn-primary">
+            <i class="bi bi-printer me-2"></i>Print
+        </button>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <!-- Invoice Header -->
+        <div class="row mb-4">
+            <div class="col-md-6">
+                <h4 class="mb-3">BAdmin</h4>
+                <p class="text-muted mb-0">
+                    123 Business Street<br>
+                    New York, NY 10001<br>
+                    United States
+                </p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <h4 class="mb-3">Invoice</h4>
+                <p class="text-muted mb-0">
+                    <strong>Invoice #:</strong> INV-2024-001<br>
+                    <strong>Date:</strong> January 15, 2024<br>
+                    <strong>Due Date:</strong> February 15, 2024
+                </p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- Bill To -->
+        <div class="row mb-4">
+            <div class="col-md-6">
+                <h6 class="mb-2">Bill To:</h6>
+                <p class="mb-0">
+                    <strong>Acme Corporation</strong><br>
+                    456 Client Avenue<br>
+                    Los Angeles, CA 90001<br>
+                    United States
+                </p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <h6 class="mb-2">Payment Method:</h6>
+                <p class="mb-0">
+                    <strong>Credit Card</strong><br>
+                    **** **** **** 4242<br>
+                    Expires: 12/2025
+                </p>
+            </div>
+        </div>
+
+        <!-- Invoice Items -->
+        <div class="table-responsive mb-4">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Description</th>
+                        <th class="text-end">Quantity</th>
+                        <th class="text-end">Unit Price</th>
+                        <th class="text-end">Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <strong>Premium Plan - Monthly</strong><br>
+                            <small class="text-muted">Full access to all features</small>
+                        </td>
+                        <td class="text-end">1</td>
+                        <td class="text-end">$99.00</td>
+                        <td class="text-end">$99.00</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <strong>Additional Storage (500GB)</strong><br>
+                            <small class="text-muted">Extra storage space</small>
+                        </td>
+                        <td class="text-end">1</td>
+                        <td class="text-end">$29.00</td>
+                        <td class="text-end">$29.00</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <strong>Priority Support</strong><br>
+                            <small class="text-muted">24/7 priority support</small>
+                        </td>
+                        <td class="text-end">1</td>
+                        <td class="text-end">$19.00</td>
+                        <td class="text-end">$19.00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Invoice Summary -->
+        <div class="row">
+            <div class="col-md-6 offset-md-6">
+                <div class="table-responsive">
+                    <table class="table">
+                        <tbody>
+                            <tr>
+                                <td><strong>Subtotal</strong></td>
+                                <td class="text-end">$147.00</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Tax (10%)</strong></td>
+                                <td class="text-end">$14.70</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Discount (5%)</strong></td>
+                                <td class="text-end">-$7.35</td>
+                            </tr>
+                            <tr class="table-active">
+                                <td><strong>Total</strong></td>
+                                <td class="text-end"><strong>$154.35</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-4">
+
+        <!-- Payment Info -->
+        <div class="row">
+            <div class="col-12">
+                <p class="text-muted mb-0">
+                    <small>
+                        <strong>Payment Terms:</strong> Net 30 days. Payment is due within 30 days of invoice date.<br>
+                        <strong>Thank you for your business!</strong>
+                    </small>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+    </main>
+    <footer class="footer">
+    <div class="footer-left">
+        <span>&copy; 2024 <strong>BAdmin</strong>. All rights reserved.</span>
+    </div>
+    <div class="footer-right">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Support</a>
+    </div>
+</footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="js/main.js"></script>
+    <script>
+        // Ocultar loader cuando la página esté completamente cargada
+        window.addEventListener('load', function() {
+            const loader = document.getElementById('pageLoader');
+            if (loader) {
+                loader.classList.add('fade-out');
+                setTimeout(function() {
+                    loader.style.display = 'none';
+                }, 300);
+            }
+        });
+    </script>
+</body>
+</html>
+

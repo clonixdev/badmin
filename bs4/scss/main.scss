@@ -1,0 +1,11 @@
+// Importar variables personalizadas primero
+@import 'variables';
+
+// Nota: Bootstrap 4 se carga via CDN en los layouts
+// Aquí solo importamos los estilos personalizados
+// Si necesitas importar Bootstrap 4 completo, descomenta la siguiente línea:
+// @import '../../node_modules/bootstrap4/scss/bootstrap';
+
+// Importar estilos personalizados
+@import 'custom';
+

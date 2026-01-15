@@ -1,0 +1,104 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top" style="z-index: 1000;">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+            <i class="bi bi-speedometer2 mr-2 text-primary"></i>
+            <strong>BAdmin</strong>
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mr-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html" data-page="index">
+                        <i class="bi bi-house-door mr-1"></i>Dashboard
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="tables.html" data-page="tables">
+                        <i class="bi bi-table mr-1"></i>Tables
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="forms.html" data-page="forms">
+                        <i class="bi bi-file-text mr-1"></i>Forms
+                    </a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="chartsDropdown" role="button" data-toggle="dropdown">
+                        <i class="bi bi-bar-chart mr-1"></i>Charts
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="chartsDropdown">
+                        <li><a class="dropdown-item" href="charts.html">All Charts</a></li>
+                        <li><a class="dropdown-item" href="#">Line Charts</a></li>
+                        <li><a class="dropdown-item" href="#">Bar Charts</a></li>
+                        <li><a class="dropdown-item" href="#">Pie Charts</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="chat.html" data-page="chat">
+                        <i class="bi bi-chat-dots mr-1"></i>Chat
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="mailbox.html" data-page="mailbox">
+                        <i class="bi bi-envelope mr-1"></i>Mailbox
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="calendar.html" data-page="calendar">
+                        <i class="bi bi-calendar mr-1"></i>Calendar
+                    </a>
+                </li>
+            </ul>
+            <div class="d-flex align-items-center">
+                <!-- Fullscreen Toggle -->
+                <button class="btn btn-sm btn-outline-secondary mr-2" id="fullscreenToggle" title="Toggle fullscreen">
+                    <i class="bi bi-fullscreen"></i>
+                </button>
+                <!-- Theme Toggle -->
+                <button class="btn btn-sm btn-outline-secondary mr-2" id="themeToggle" title="Change theme">
+                    <i class="bi bi-moon"></i>
+                </button>
+                <!-- Layout Toggle -->
+                <div class="dropdown mr-2">
+                    <button class="btn btn-sm btn-outline-secondary dropdown-toggle" type="button" id="layoutDropdown" data-toggle="dropdown">
+                        <i class="bi bi-layout-split"></i>
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-right" aria-labelledby="layoutDropdown">
+                        <li><a class="dropdown-item" href="#" data-layout="sidebar">Sidebar</a></li>
+                        <li><a class="dropdown-item" href="#" data-layout="top-nav">Top Navigation</a></li>
+                        <li><a class="dropdown-item" href="#" data-layout="top-sidebar">Top + Sidebar</a></li>
+                    </ul>
+                </div>
+                <!-- Notifications -->
+                <div class="dropdown mr-2">
+                    <button class="btn btn-sm btn-outline-secondary position-relative" type="button" id="notificationsDropdown" data-toggle="dropdown">
+                        <i class="bi bi-bell"></i>
+                        <span class="position-absolute top-0 right-0 badge badge-pill badge-danger" style="font-size: 0.65rem; padding: 0.25em 0.5em; transform: translate(25%, -25%);">3</span>
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-right" aria-labelledby="notificationsDropdown">
+                        <li class="dropdown-header">Notifications</li>
+                        <li><a class="dropdown-item" href="#">New order received</a></li>
+                        <li><a class="dropdown-item" href="#">New user registered</a></li>
+                        <li><a class="dropdown-item" href="#">System alert</a></li>
+                    </ul>
+                </div>
+                <!-- User Profile -->
+                <div class="dropdown">
+                    <button class="btn btn-sm btn-outline-secondary d-flex align-items-center" type="button" id="userProfileDropdown" data-toggle="dropdown">
+                        <div class="avatar mr-2" style="width: 28px; height: 28px; font-size: 0.7rem;">JD</div>
+                        <span class="d-none d-md-inline">Juan Doe</span>
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-right" aria-labelledby="userProfileDropdown">
+                        <li><a class="dropdown-item" href="profile.html"><i class="bi bi-person mr-2"></i>Profile</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="bi bi-gear mr-2"></i>Settings</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item text-danger" href="login.html"><i class="bi bi-box-arrow-right mr-2"></i>Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+

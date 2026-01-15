@@ -1,0 +1,210 @@
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h1 class="h3 mb-1">Mailbox</h1>
+        <p class="text-muted mb-0">Manage your emails</p>
+    </div>
+    <button class="btn btn-primary">
+        <i class="bi bi-pencil-square me-2"></i>Compose
+    </button>
+</div>
+
+<div class="row g-4">
+    <!-- Mail Folders -->
+    <div class="col-lg-3">
+        <div class="card">
+            <div class="card-body">
+                <div class="d-grid gap-2 mb-4">
+                    <button class="btn btn-primary">
+                        <i class="bi bi-pencil-square me-2"></i>Compose
+                    </button>
+                </div>
+                <ul class="list-unstyled mb-0">
+                    <li class="mb-2">
+                        <a href="#" class="text-decoration-none d-flex align-items-center p-2 rounded active">
+                            <i class="bi bi-inbox me-2"></i>
+                            <span>Inbox</span>
+                            <span class="badge bg-primary ms-auto">12</span>
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="text-decoration-none d-flex align-items-center p-2 rounded">
+                            <i class="bi bi-star me-2"></i>
+                            <span>Starred</span>
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="text-decoration-none d-flex align-items-center p-2 rounded">
+                            <i class="bi bi-clock me-2"></i>
+                            <span>Snoozed</span>
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="text-decoration-none d-flex align-items-center p-2 rounded">
+                            <i class="bi bi-send me-2"></i>
+                            <span>Sent</span>
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="text-decoration-none d-flex align-items-center p-2 rounded">
+                            <i class="bi bi-file-text me-2"></i>
+                            <span>Drafts</span>
+                            <span class="badge bg-secondary ms-auto">3</span>
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="text-decoration-none d-flex align-items-center p-2 rounded">
+                            <i class="bi bi-trash me-2"></i>
+                            <span>Trash</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Email List -->
+    <div class="col-lg-9">
+        <div class="card">
+            <div class="card-header">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input" id="selectAllEmails">
+                    </div>
+                    <div class="btn-group btn-group-sm">
+                        <button class="btn btn-outline-secondary" title="Archive">
+                            <i class="bi bi-archive"></i>
+                        </button>
+                        <button class="btn btn-outline-secondary" title="Delete">
+                            <i class="bi bi-trash"></i>
+                        </button>
+                        <button class="btn btn-outline-secondary" title="Mark as read">
+                            <i class="bi bi-envelope-open"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body p-0">
+                <div class="list-group list-group-flush">
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <div class="d-flex align-items-center">
+                            <div class="form-check me-3">
+                                <input type="checkbox" class="form-check-input">
+                            </div>
+                            <div class="avatar me-3" style="width: 40px; height: 40px; font-size: 0.875rem; background: linear-gradient(135deg, #6366f1, #8b5cf6);">MS</div>
+                            <div class="flex-grow-1">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <h6 class="mb-0">María Sánchez <span class="badge bg-primary ms-2">New</span></h6>
+                                        <p class="mb-0 small text-truncate" style="max-width: 500px;">Project update: Q1 results are in</p>
+                                    </div>
+                                    <small class="text-muted">2 hours ago</small>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <div class="d-flex align-items-center">
+                            <div class="form-check me-3">
+                                <input type="checkbox" class="form-check-input">
+                            </div>
+                            <div class="avatar me-3" style="width: 40px; height: 40px; font-size: 0.875rem; background: linear-gradient(135deg, #10b981, #06b6d4);">PG</div>
+                            <div class="flex-grow-1">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <h6 class="mb-0">Pedro García <span class="badge bg-primary ms-2">New</span></h6>
+                                        <p class="mb-0 small text-truncate" style="max-width: 500px;">Re: Monthly report review</p>
+                                    </div>
+                                    <small class="text-muted">5 hours ago</small>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <div class="d-flex align-items-center">
+                            <div class="form-check me-3">
+                                <input type="checkbox" class="form-check-input">
+                            </div>
+                            <div class="avatar me-3" style="width: 40px; height: 40px; font-size: 0.875rem; background: linear-gradient(135deg, #f59e0b, #ef4444);">LG</div>
+                            <div class="flex-grow-1">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <h6 class="mb-0">Laura Gómez</h6>
+                                        <p class="mb-0 small text-truncate" style="max-width: 500px;">Team meeting scheduled for next week</p>
+                                    </div>
+                                    <small class="text-muted">1 day ago</small>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <div class="d-flex align-items-center">
+                            <div class="form-check me-3">
+                                <input type="checkbox" class="form-check-input">
+                            </div>
+                            <div class="avatar me-3" style="width: 40px; height: 40px; font-size: 0.875rem; background: linear-gradient(135deg, #8b5cf6, #6366f1);">CR</div>
+                            <div class="flex-grow-1">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <h6 class="mb-0">Carlos Rodríguez</h6>
+                                        <p class="mb-0 small text-truncate" style="max-width: 500px;">New feature request: Dashboard improvements</p>
+                                    </div>
+                                    <small class="text-muted">2 days ago</small>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <div class="d-flex align-items-center">
+                            <div class="form-check me-3">
+                                <input type="checkbox" class="form-check-input">
+                            </div>
+                            <div class="avatar me-3" style="width: 40px; height: 40px; font-size: 0.875rem; background: linear-gradient(135deg, #06b6d4, #6366f1);">AB</div>
+                            <div class="flex-grow-1">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <h6 class="mb-0">Ana Blanco</h6>
+                                        <p class="mb-0 small text-truncate" style="max-width: 500px;">Weekly newsletter: Latest updates</p>
+                                    </div>
+                                    <small class="text-muted">3 days ago</small>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="card-footer">
+                <nav aria-label="Pagination">
+                    <ul class="pagination justify-content-center mb-0">
+                        <li class="page-item disabled">
+                            <a class="page-link" href="#" tabindex="-1">Previous</a>
+                        </li>
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                        <li class="page-item">
+                            <a class="page-link" href="#">Next</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Select all emails checkbox
+        const selectAll = document.getElementById('selectAllEmails');
+        if (selectAll) {
+            selectAll.addEventListener('change', function(e) {
+                const checkboxes = document.querySelectorAll('.list-group-item input[type="checkbox"]');
+                checkboxes.forEach(checkbox => {
+                    checkbox.checked = e.target.checked;
+                });
+            });
+        }
+    });
+</script>
+
+
+

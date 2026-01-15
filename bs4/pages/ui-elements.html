@@ -1,0 +1,583 @@
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h1 class="h3 mb-1">UI Elements</h1>
+        <p class="text-muted mb-0">Bootstrap components and examples</p>
+    </div>
+</div>
+
+<div class="row g-4">
+    <!-- Navigation Tabs -->
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <ul class="nav nav-tabs card-header-tabs" id="uiTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="general-tab" data-bs-toggle="tab" data-bs-target="#general" type="button" role="tab">
+                            General
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="buttons-tab" data-bs-toggle="tab" data-bs-target="#buttons" type="button" role="tab">
+                            Buttons
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="icons-tab" data-bs-toggle="tab" data-bs-target="#icons" type="button" role="tab">
+                            Icons
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="alerts-tab" data-bs-toggle="tab" data-bs-target="#alerts" type="button" role="tab">
+                            Alerts
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="modals-tab" data-bs-toggle="tab" data-bs-target="#modals" type="button" role="tab">
+                            Modals
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="sliders-tab" data-bs-toggle="tab" data-bs-target="#sliders" type="button" role="tab">
+                            Sliders
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="navbars-tab" data-bs-toggle="tab" data-bs-target="#navbars" type="button" role="tab">
+                            Navbars
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tabs-tab" data-bs-toggle="tab" data-bs-target="#tabs" type="button" role="tab">
+                            Tabs
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="timeline-tab" data-bs-toggle="tab" data-bs-target="#timeline" type="button" role="tab">
+                            Timeline
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="ribbons-tab" data-bs-toggle="tab" data-bs-target="#ribbons" type="button" role="tab">
+                            Ribbons
+                        </button>
+                    </li>
+                </ul>
+            </div>
+            <div class="card-body">
+                <div class="tab-content" id="uiTabsContent">
+                    <!-- General Tab -->
+                    <div class="tab-pane fade show active" id="general" role="tabpanel">
+                        <h5 class="mb-3">Typography</h5>
+                        <div class="mb-4">
+                            <h1>Heading 1</h1>
+                            <h2>Heading 2</h2>
+                            <h3>Heading 3</h3>
+                            <h4>Heading 4</h4>
+                            <h5>Heading 5</h5>
+                            <h6>Heading 6</h6>
+                            <p class="lead">This is a lead paragraph. It stands out from regular paragraphs.</p>
+                            <p>Regular paragraph text. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </div>
+
+                        <h5 class="mb-3">Badges</h5>
+                        <div class="mb-4">
+                            <span class="badge bg-primary">Primary</span>
+                            <span class="badge bg-secondary">Secondary</span>
+                            <span class="badge bg-success">Success</span>
+                            <span class="badge bg-danger">Danger</span>
+                            <span class="badge bg-warning text-dark">Warning</span>
+                            <span class="badge bg-info">Info</span>
+                            <span class="badge bg-light text-dark">Light</span>
+                            <span class="badge bg-dark">Dark</span>
+                        </div>
+
+                        <h5 class="mb-3">Progress Bars</h5>
+                        <div class="mb-4">
+                            <div class="progress mb-2" style="height: 20px;">
+                                <div class="progress-bar" role="progressbar" style="width: 25%">25%</div>
+                            </div>
+                            <div class="progress mb-2" style="height: 20px;">
+                                <div class="progress-bar bg-success" role="progressbar" style="width: 50%">50%</div>
+                            </div>
+                            <div class="progress mb-2" style="height: 20px;">
+                                <div class="progress-bar bg-info" role="progressbar" style="width: 75%">75%</div>
+                            </div>
+                            <div class="progress" style="height: 20px;">
+                                <div class="progress-bar bg-warning" role="progressbar" style="width: 100%">100%</div>
+                            </div>
+                        </div>
+
+                        <h5 class="mb-3">Breadcrumbs</h5>
+                        <nav aria-label="breadcrumb" class="mb-4">
+                            <ol class="breadcrumb">
+                                <li class="breadcrumb-item"><a href="#">Home</a></li>
+                                <li class="breadcrumb-item"><a href="#">Library</a></li>
+                                <li class="breadcrumb-item active" aria-current="page">Data</li>
+                            </ol>
+                        </nav>
+
+                        <h5 class="mb-3">Pagination</h5>
+                        <nav aria-label="Page navigation example" class="mb-4">
+                            <ul class="pagination">
+                                <li class="page-item"><a class="page-link" href="#">Previous</a></li>
+                                <li class="page-item"><a class="page-link" href="#">1</a></li>
+                                <li class="page-item active"><a class="page-link" href="#">2</a></li>
+                                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                <li class="page-item"><a class="page-link" href="#">Next</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <!-- Buttons Tab -->
+                    <div class="tab-pane fade" id="buttons" role="tabpanel">
+                        <h5 class="mb-3">Button Variants</h5>
+                        <div class="mb-4">
+                            <button type="button" class="btn btn-primary">Primary</button>
+                            <button type="button" class="btn btn-secondary">Secondary</button>
+                            <button type="button" class="btn btn-success">Success</button>
+                            <button type="button" class="btn btn-danger">Danger</button>
+                            <button type="button" class="btn btn-warning">Warning</button>
+                            <button type="button" class="btn btn-info">Info</button>
+                            <button type="button" class="btn btn-light">Light</button>
+                            <button type="button" class="btn btn-dark">Dark</button>
+                        </div>
+
+                        <h5 class="mb-3">Button Outlines</h5>
+                        <div class="mb-4">
+                            <button type="button" class="btn btn-outline-primary">Primary</button>
+                            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+                            <button type="button" class="btn btn-outline-success">Success</button>
+                            <button type="button" class="btn btn-outline-danger">Danger</button>
+                            <button type="button" class="btn btn-outline-warning">Warning</button>
+                            <button type="button" class="btn btn-outline-info">Info</button>
+                        </div>
+
+                        <h5 class="mb-3">Button Sizes</h5>
+                        <div class="mb-4">
+                            <button type="button" class="btn btn-primary btn-lg">Large</button>
+                            <button type="button" class="btn btn-primary">Default</button>
+                            <button type="button" class="btn btn-primary btn-sm">Small</button>
+                        </div>
+
+                        <h5 class="mb-3">Button Groups</h5>
+                        <div class="mb-4">
+                            <div class="btn-group" role="group">
+                                <button type="button" class="btn btn-primary">Left</button>
+                                <button type="button" class="btn btn-primary">Middle</button>
+                                <button type="button" class="btn btn-primary">Right</button>
+                            </div>
+                        </div>
+
+                        <h5 class="mb-3">Icon Buttons</h5>
+                        <div class="mb-4">
+                            <button type="button" class="btn btn-primary">
+                                <i class="bi bi-heart me-2"></i>Like
+                            </button>
+                            <button type="button" class="btn btn-success">
+                                <i class="bi bi-check-circle me-2"></i>Approve
+                            </button>
+                            <button type="button" class="btn btn-danger">
+                                <i class="bi bi-trash me-2"></i>Delete
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Icons Tab -->
+                    <div class="tab-pane fade" id="icons" role="tabpanel">
+                        <h5 class="mb-3">Bootstrap Icons</h5>
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-3 col-sm-4 col-6">
+                                <div class="text-center p-3 border rounded">
+                                    <i class="bi bi-house-door" style="font-size: 2rem; color: #6366f1;"></i>
+                                    <div class="mt-2 small">house-door</div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-sm-4 col-6">
+                                <div class="text-center p-3 border rounded">
+                                    <i class="bi bi-person" style="font-size: 2rem; color: #6366f1;"></i>
+                                    <div class="mt-2 small">person</div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-sm-4 col-6">
+                                <div class="text-center p-3 border rounded">
+                                    <i class="bi bi-gear" style="font-size: 2rem; color: #6366f1;"></i>
+                                    <div class="mt-2 small">gear</div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-sm-4 col-6">
+                                <div class="text-center p-3 border rounded">
+                                    <i class="bi bi-bell" style="font-size: 2rem; color: #6366f1;"></i>
+                                    <div class="mt-2 small">bell</div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-sm-4 col-6">
+                                <div class="text-center p-3 border rounded">
+                                    <i class="bi bi-envelope" style="font-size: 2rem; color: #6366f1;"></i>
+                                    <div class="mt-2 small">envelope</div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-sm-4 col-6">
+                                <div class="text-center p-3 border rounded">
+                                    <i class="bi bi-calendar" style="font-size: 2rem; color: #6366f1;"></i>
+                                    <div class="mt-2 small">calendar</div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-sm-4 col-6">
+                                <div class="text-center p-3 border rounded">
+                                    <i class="bi bi-chat-dots" style="font-size: 2rem; color: #6366f1;"></i>
+                                    <div class="mt-2 small">chat-dots</div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-sm-4 col-6">
+                                <div class="text-center p-3 border rounded">
+                                    <i class="bi bi-graph-up" style="font-size: 2rem; color: #6366f1;"></i>
+                                    <div class="mt-2 small">graph-up</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Alerts Tab -->
+                    <div class="tab-pane fade" id="alerts" role="tabpanel">
+                        <h5 class="mb-3">Alert Variants</h5>
+                        <div class="mb-4">
+                            <div class="alert alert-primary" role="alert">
+                                <i class="bi bi-info-circle me-2"></i>A simple primary alert!
+                            </div>
+                            <div class="alert alert-secondary" role="alert">
+                                <i class="bi bi-info-circle me-2"></i>A simple secondary alert!
+                            </div>
+                            <div class="alert alert-success" role="alert">
+                                <i class="bi bi-check-circle me-2"></i>A simple success alert!
+                            </div>
+                            <div class="alert alert-danger" role="alert">
+                                <i class="bi bi-exclamation-triangle me-2"></i>A simple danger alert!
+                            </div>
+                            <div class="alert alert-warning" role="alert">
+                                <i class="bi bi-exclamation-triangle me-2"></i>A simple warning alert!
+                            </div>
+                            <div class="alert alert-info" role="alert">
+                                <i class="bi bi-info-circle me-2"></i>A simple info alert!
+                            </div>
+                        </div>
+
+                        <h5 class="mb-3">Dismissible Alerts</h5>
+                        <div class="mb-4">
+                            <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                                <strong>Warning!</strong> This alert can be dismissed.
+                                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                            </div>
+                        </div>
+
+                        <h5 class="mb-3">Alert with Links</h5>
+                        <div class="mb-4">
+                            <div class="alert alert-primary" role="alert">
+                                A simple primary alert with <a href="#" class="alert-link">an example link</a>.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Modals Tab -->
+                    <div class="tab-pane fade" id="modals" role="tabpanel">
+                        <h5 class="mb-3">Modal Examples</h5>
+                        <div class="mb-4">
+                            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                Launch Demo Modal
+                            </button>
+                            <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#exampleModalLarge">
+                                Large Modal
+                            </button>
+                            <button type="button" class="btn btn-info" data-bs-toggle="modal" data-bs-target="#exampleModalSmall">
+                                Small Modal
+                            </button>
+                        </div>
+
+                        <!-- Standard Modal -->
+                        <div class="modal fade" id="exampleModal" tabindex="-1">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title">Modal Title</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <p>This is a standard modal dialog. You can add any content here.</p>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                        <button type="button" class="btn btn-primary">Save changes</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Large Modal -->
+                        <div class="modal fade" id="exampleModalLarge" tabindex="-1">
+                            <div class="modal-dialog modal-lg">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title">Large Modal</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <p>This is a large modal. It has more width than the standard modal.</p>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                        <button type="button" class="btn btn-primary">Save changes</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Small Modal -->
+                        <div class="modal fade" id="exampleModalSmall" tabindex="-1">
+                            <div class="modal-dialog modal-sm">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title">Small Modal</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <p>This is a small modal.</p>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sliders Tab -->
+                    <div class="tab-pane fade" id="sliders" role="tabpanel">
+                        <h5 class="mb-3">Range Sliders</h5>
+                        <div class="mb-4">
+                            <label for="customRange1" class="form-label">Default Range</label>
+                            <input type="range" class="form-range" id="customRange1">
+                        </div>
+                        <div class="mb-4">
+                            <label for="customRange2" class="form-label">Min: 0, Max: 100, Step: 10</label>
+                            <input type="range" class="form-range" id="customRange2" min="0" max="100" step="10">
+                            <div class="d-flex justify-content-between small text-muted">
+                                <span>0</span>
+                                <span>100</span>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <label for="customRange3" class="form-label">With Value Display</label>
+                            <input type="range" class="form-range" id="customRange3" min="0" max="100" value="50">
+                            <div class="text-center">
+                                <span id="rangeValue" class="badge bg-primary">50</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navbars Tab -->
+                    <div class="tab-pane fade" id="navbars" role="tabpanel">
+                        <h5 class="mb-3">Navbar Examples</h5>
+                        <div class="mb-4">
+                            <nav class="navbar navbar-expand-lg navbar-light bg-light mb-3">
+                                <div class="container-fluid">
+                                    <a class="navbar-brand" href="#">Navbar</a>
+                                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarExample1">
+                                        <span class="navbar-toggler-icon"></span>
+                                    </button>
+                                    <div class="collapse navbar-collapse" id="navbarExample1">
+                                        <ul class="navbar-nav me-auto">
+                                            <li class="nav-item">
+                                                <a class="nav-link active" href="#">Home</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#">Link</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </nav>
+
+                            <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                                <div class="container-fluid">
+                                    <a class="navbar-brand" href="#">Dark Navbar</a>
+                                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarExample2">
+                                        <span class="navbar-toggler-icon"></span>
+                                    </button>
+                                    <div class="collapse navbar-collapse" id="navbarExample2">
+                                        <ul class="navbar-nav me-auto">
+                                            <li class="nav-item">
+                                                <a class="nav-link active" href="#">Home</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#">Link</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </nav>
+                        </div>
+                    </div>
+
+                    <!-- Tabs Tab -->
+                    <div class="tab-pane fade" id="tabs" role="tabpanel">
+                        <h5 class="mb-3">Tab Examples</h5>
+                        <div class="mb-4">
+                            <ul class="nav nav-tabs" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tab1" type="button">Tab 1</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab2" type="button">Tab 2</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab3" type="button">Tab 3</button>
+                                </li>
+                            </ul>
+                            <div class="tab-content p-3 border border-top-0">
+                                <div class="tab-pane fade show active" id="tab1">
+                                    <p>Content for Tab 1. This is the first tab content.</p>
+                                </div>
+                                <div class="tab-pane fade" id="tab2">
+                                    <p>Content for Tab 2. This is the second tab content.</p>
+                                </div>
+                                <div class="tab-pane fade" id="tab3">
+                                    <p>Content for Tab 3. This is the third tab content.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h5 class="mb-3">Pills Tabs</h5>
+                        <div class="mb-4">
+                            <ul class="nav nav-pills" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#pill1" type="button">Pill 1</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pill2" type="button">Pill 2</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pill3" type="button">Pill 3</button>
+                                </li>
+                            </ul>
+                            <div class="tab-content p-3">
+                                <div class="tab-pane fade show active" id="pill1">
+                                    <p>Content for Pill 1.</p>
+                                </div>
+                                <div class="tab-pane fade" id="pill2">
+                                    <p>Content for Pill 2.</p>
+                                </div>
+                                <div class="tab-pane fade" id="pill3">
+                                    <p>Content for Pill 3.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Tab -->
+                    <div class="tab-pane fade" id="timeline" role="tabpanel">
+                        <h5 class="mb-3">Timeline</h5>
+                        <div class="position-relative">
+                            <div class="d-flex mb-4">
+                                <div class="flex-shrink-0">
+                                    <div class="avatar" style="width: 40px; height: 40px; font-size: 0.875rem; background: linear-gradient(135deg, #6366f1, #8b5cf6);">MS</div>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <h6 class="card-title mb-1">María Sánchez</h6>
+                                            <small class="text-muted">2 hours ago</small>
+                                            <p class="mb-0 mt-2">Created a new project proposal</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-flex mb-4">
+                                <div class="flex-shrink-0">
+                                    <div class="avatar" style="width: 40px; height: 40px; font-size: 0.875rem; background: linear-gradient(135deg, #10b981, #06b6d4);">PG</div>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <h6 class="card-title mb-1">Pedro García</h6>
+                                            <small class="text-muted">5 hours ago</small>
+                                            <p class="mb-0 mt-2">Updated the monthly report</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-flex mb-4">
+                                <div class="flex-shrink-0">
+                                    <div class="avatar" style="width: 40px; height: 40px; font-size: 0.875rem; background: linear-gradient(135deg, #f59e0b, #ef4444);">LG</div>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <h6 class="card-title mb-1">Laura Gómez</h6>
+                                            <small class="text-muted">1 day ago</small>
+                                            <p class="mb-0 mt-2">Completed the design review</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ribbons Tab -->
+                    <div class="tab-pane fade" id="ribbons" role="tabpanel">
+                        <h5 class="mb-3">Ribbons</h5>
+                        <div class="row g-4">
+                            <div class="col-md-4">
+                                <div class="card position-relative">
+                                    <div class="position-absolute top-0 end-0 bg-primary text-white px-3 py-1" style="clip-path: polygon(0 0, 100% 0, 100% 100%, 0 85%);">
+                                        <small>New</small>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Card with Ribbon</h5>
+                                        <p class="card-text">This card has a ribbon in the top-right corner.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card position-relative">
+                                    <div class="position-absolute top-0 start-0 bg-success text-white px-3 py-1" style="clip-path: polygon(0 0, 100% 0, 85% 100%, 0 100%);">
+                                        <small>Sale</small>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Card with Left Ribbon</h5>
+                                        <p class="card-text">This card has a ribbon in the top-left corner.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card position-relative">
+                                    <div class="position-absolute top-0 end-0 bg-danger text-white px-3 py-1" style="clip-path: polygon(0 0, 100% 0, 100% 100%, 15% 100%);">
+                                        <small>Hot</small>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Card with Ribbon</h5>
+                                        <p class="card-text">Another ribbon example with different style.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Range slider value display
+        const rangeSlider = document.getElementById('customRange3');
+        const rangeValue = document.getElementById('rangeValue');
+        if (rangeSlider && rangeValue) {
+            rangeSlider.addEventListener('input', function() {
+                rangeValue.textContent = this.value;
+            });
+        }
+    });
+</script>
+
+
+
